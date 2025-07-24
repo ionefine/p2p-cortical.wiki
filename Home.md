@@ -4,6 +4,18 @@ This wiki contains descriptions of important functions and a number of usage exa
 
 ## Function Index
 
+## Function Index
+
+| Category                          | Key Functions                                                                                                                                       |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Trial Definition - temporal properties** | [`define_trial`](Functions/define_trial), [`generate_pt`](Functions/generate_pt), [`define_temporalparameters`](Functions/define_temporalparameters)                                |
+| **Cortical and Visual Space**     | [`define_cortex`](Functions/define_cortex), [`define_visualmap`](Functions/define_visualmap), [`generate_corticalmap`](Functions/generate_corticalmap), [`generate_ef`](Functions/generate_ef), [`define_electrodes`](Functions/define_electrodes), [`c2v_define_electrodes`](Functions/c2v_define_electrodes) |
+| **Cortical Response Simulation**  | [`generate_corticalelectricalresponse`](Functions/generate_corticalelectricalresponse), [`generate_corticalcell`](Functions/generate_corticalcell)                                    |
+| **Phosphene Simulation**          | [`generate_phosphene`](Functions/generate_phosphene), [`fit_ellipse_to_phosphene`](Functions/fit_ellipse_to_phosphene), [`convolve_model`](Functions/convolve_model)                 |
+| **Plotting Utilities**            | [`plotretgrid`](Functions/plotretgrid), [`plotcortgrid`](Functions/plotcortgrid)                                                                 |
+| **Transform Utilities**           | [`v2c_real`](Functions/v2c_real), [`c2v_real`](Functions/c2v_real), [`v2c_cplx`](Functions/v2c_cplx), [`c2v_cplx`](Functions/c2v_cplx), [`isValidCortex`](Functions/isValidCortex)     |
+
+
 | Category                  | Key Functions                                                                                   |
 |---------------------------|--------------------------------------------------------------------------------------------------|
 | **Trial Definition - temporal properties** | [`define_trial`](define_trial), [`generate_pt`](Function/generate_pt), [`define_temporalparameters`](#define_temporalparameters) |
