@@ -4,8 +4,6 @@ This wiki contains descriptions of important functions and a number of usage exa
 
 ## Function Index
 
-## Function Index
-
 | Category                          | Key Functions                                                                                                                                       |
 |-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Trial Definition - temporal properties** | [`define_trial`](Functions/define_trial), [`generate_pt`](Functions/generate_pt), [`define_temporalparameters`](Functions/define_temporalparameters)                                |
