@@ -6,7 +6,7 @@ This wiki contains descriptions of important functions and a number of usage exa
 
 | Category                  | Key Functions                                                                                   |
 |---------------------------|--------------------------------------------------------------------------------------------------|
-| **Trial Definition - temporal properties** | [`define_trial`](#define_trial), [`generate_pt`](Function/generate_pt), [`define_temporalparameters`](#define_temporalparameters) |
+| **Trial Definition - temporal properties** | [`define_trial`](define_trial), [`generate_pt`](Function/generate_pt), [`define_temporalparameters`](#define_temporalparameters) |
 | **Cortical and Visual Space** | [`define_cortex`](#define_cortex), [`define_visualmap`](#define_visualmap),[`generate_corticalmap`](#generate_corticalmap), [`generate_ef`](#generate_ef), [`define_electrodes`](#define_electrodes),[`c2v_define_electrodes`](#c2v_define_electrodes)|
 | **Cortical Response Simulation**  | [`generate_corticalelectricalresponse`](#generate_corticalelectricalresponse), [`generate_corticalcell`](#generate_corticalcell)                                               |
 | **Phosphene Simulation**  | [`generate_phosphene`](#generate_phosphene), [`fit_ellipse_to_phosphene`](#fit_ellipse_to_phosphene), [`convolve_model`](#convolve_model) |
