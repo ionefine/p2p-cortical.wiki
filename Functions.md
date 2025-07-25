@@ -23,7 +23,7 @@ function trl = define_trial(tp, varargin)
 [`p2p_c.m: line 16`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L16)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 ---
 
@@ -40,7 +40,7 @@ function pt = generate_pt(trl, tp)
 [`p2p_c.m: line 60`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L60)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 ---
 
@@ -57,7 +57,7 @@ function [tp, nc] = define_temporalparameters(varargin)
 [`p2p_c.m: line 847`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L847)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 ---
 
@@ -74,7 +74,7 @@ function c = define_cortex(c)
 [`p2p_c.m: line 102`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L102)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 ---
 
@@ -91,7 +91,7 @@ function v = define_visualmap(v)
 [`p2p_c.m: line 317`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L317)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 ---
@@ -109,7 +109,7 @@ function [c, v] = generate_corticalmap(c, v)
 [`p2p_c.m: line 228`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L24)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 ---
@@ -127,7 +127,7 @@ function [c] = generate_ef(c)
 [`p2p_c.m: line 191`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L191)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 ---
@@ -145,7 +145,7 @@ function [c, v] = define_electrodes(c, v)
 [`p2p_c.m: line 343`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L343)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 ---
@@ -162,7 +162,7 @@ function v = c2v_define_electrodes(c,v)
 [`p2p_c.m: line 387`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L387)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 
@@ -181,7 +181,7 @@ function [v, c] = generate_corticalelectricalresponse(c, v)
 [`p2p_c.m: line 416`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L416)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 
@@ -219,7 +219,7 @@ function [trl_array, v] = generate_phosphene(v, tp, trl)
 [`p2p_c.m: line 632`](https://github.com/ionefine/p2p-cortical/blob/main/p2p_c.m#L632)
 
 **Where to Find Example**  
-[`Simulate_Individual_RFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_Individual_RFs.m#LXX)
+[`Simulate_IndividualRFs.m`](https://github.com/ionefine/p2p-cortical/blob/main/Simulate_IndividualRFs.m#LXX)
 
 
 
