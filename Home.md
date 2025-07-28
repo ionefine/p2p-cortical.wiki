@@ -4,8 +4,6 @@ This wiki contains descriptions of important functions and a number of usage exa
 
 ## Function Index
 
-## Function Index
-
 | Category                          | Key Functions                                                                                                                                       |
 |-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Trial Definition - temporal properties** | [`define_trial`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_trial), [`generate_pt`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_pt), [`define_temporalparameters`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_temporalparameters) |
