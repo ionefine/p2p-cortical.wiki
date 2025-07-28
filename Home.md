@@ -23,4 +23,5 @@ This code simulates the predicted phosphene for a simple array. The example case
 ## Simulate_Individual_RFs.m
 Simple program to define a trial and electrode array and then simulate phosphenes produced for each electrode. 
 
+https://github.com/ionefine/p2p-cortical/blob/main/wiki_pictures/phosphenes.avi
 
