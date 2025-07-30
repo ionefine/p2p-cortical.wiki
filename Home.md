@@ -13,7 +13,7 @@ This wiki contains descriptions of important functions and a number of usage exa
 | **Plotting Utilities**            | [`plotretgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotretgrid), [`plotcortgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotcortgrid) |
 | **Transform Utilities**           | [`v2c_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_real), [`c2v_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_real), [`v2c_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_cplx), [`c2v_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_cplx), [`isValidCortex`](https://github.com/ionefine/p2p-cortical/wiki/Functions#isvalidcortex) |
 
-##p2p_c.m
+## p2p_c.m
 Contain all p2p_c functions.
 
 ## Simulate_Array.m
@@ -28,10 +28,10 @@ Simple program to define a trial and electrode array and then simulate phosphene
 ## Phosphene_Sz_vs_Ecc_Simulate
 Simulates phosphene size as a function of eccentricity and electrode size.
 
-##optUW.m
+## optUW.m
 Holds all support functions for UW optimization functions project.
 
-##fitfunc.m
+## fitfunc.m
 Holds fitfunc() functions required for optUW fitting functions.
 
 
