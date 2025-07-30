@@ -13,6 +13,8 @@ This wiki contains descriptions of important functions and a number of usage exa
 | **Plotting Utilities**            | [`plotretgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotretgrid), [`plotcortgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotcortgrid) |
 | **Transform Utilities**           | [`v2c_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_real), [`c2v_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_real), [`v2c_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_cplx), [`c2v_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_cplx), [`isValidCortex`](https://github.com/ionefine/p2p-cortical/wiki/Functions#isvalidcortex) |
 
+##p2p_c.m
+Contain all p2p_c functions.
 
 ## Simulate_Array.m
 This code simulates the predicted phosphene for a simple array. The example case simulates an array implanted by Troyk et al. that contain very small electrodes separated by a max of ~1.8 mm. Our model predicts that even when separated by ~1.8 mm, percepts produced by 2 electrodes merge into a single phosphene.
@@ -22,4 +24,14 @@ This code simulates the predicted phosphene for a simple array. The example case
 Simple program to define a trial and electrode array and then simulate phosphenes produced for each electrode. 
 
 ![phosphenes produced by the different electrodes](https://github.com/ionefine/p2p-cortical/blob/main/wiki_pictures/fig4.jpg)
+
+## Phosphene_Sz_vs_Ecc_Simulate
+Simulates phosphene size as a function of eccentricity and electrode size.
+
+##optUW.m
+Holds all support functions for UW optimization functions project.
+
+##fitfunc.m
+Holds fitfunc() functions required for optUW fitting functions.
+
 
