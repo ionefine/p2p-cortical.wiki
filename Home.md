@@ -1,6 +1,6 @@
 # Welcome to the p2p-cortical wiki
 
-This wiki contains descriptions of important functions and a number of usage examples and case studies to help you get going. Go to the functions page for more in depth information on functions. 
+This wiki contains descriptions of important functions and a number of usage examples and case studies to help you get going. Many of the files recreate figures in the paper. You may get slightly different figures due to the inherent randomness in the modeling or also possibly slight tweaks made to the model. Go to the functions page for more in depth information on functions. 
 
 ## Function Index
 
