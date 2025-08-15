@@ -25,8 +25,27 @@ Simple program to define a trial and electrode array and then simulate phosphene
 
 ![phosphenes produced by the different electrodes](https://github.com/ionefine/p2p-cortical/blob/main/wiki_pictures/fig4.jpg)
 
+## Simulate_IndividualRFs_Multiple_Trials.m 
+ Simple program to define a trial and electrode array and then simulate  phosphenes produced for each electrode. This version uses genetate_phosphene_multiple and generates phosphenesfrom multiple trials to compare for each electrode
+
 ## Phosphene_Sz_vs_Ecc_Simulate
 Simulates phosphene size as a function of eccentricity and electrode size.
+
+## Bosking_SizeAmplitude_JNeuro2017.m 
+Simulates phosphene size as a function of electrode amplitude
+
+## Bosking_SizeEccentricity_JNeuro2017.m 
+Simulates phosphene brightness as a function of electrode location and pulse train
+
+##Fit_Freq_and_Pulse_Width.m 
+Fits a variety of frequency and pulse width data, examining how threshold varies with pulse width
+
+## Winawer_Brightness_Neuron2016.m 
+Simulates phosphene brightness as a function of electrode location and pulse
+train
+
+## Winawer_Size_Neuron2016.m
+Simulates phosphene size as a function of electrode location and pulse train
 
 ## optUW.m
 Holds all support functions for UW optimization functions project.
