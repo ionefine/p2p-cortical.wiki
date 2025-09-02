@@ -2,6 +2,8 @@ Currently, line numbers for links to p2p_c.m are incorrect, so ignore.
 
 ## `Function Index`
 
+# Complete Function List
+
 | **Category**                         | **Functions**                                                                                                                                                          |
 |--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Trial Definition & Temporal Props** | `define_trial`, `generate_pt`, `define_temporalparameters`                                                                                                             |
@@ -14,8 +16,6 @@ Currently, line numbers for links to p2p_c.m are incorrect, so ignore.
 | **Hypothetical Array Simulation**    | `Array_Sim_Location`, `Array_Sim_Plot`, `Array_Sim_GenerateRFmaps`, `Array_Sim_Movie`                                                                                  |
 | **Utilities**                        | `gamma`, `nonlinearity`, `v2c_real`, `c2v_real`, `v2c_cplx`, `c2v_cplx`, `isValidCortex`                                                                               |
 
-
-</body></html>
 ---
 # Trial Definition and Temporal properties
 
