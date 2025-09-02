@@ -1,4 +1,4 @@
-Currently, line numbers for links to p2p_c.m are incorrect, so ignore.
+
 
 ## `Function Index`
 
