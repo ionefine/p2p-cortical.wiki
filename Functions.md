@@ -2,19 +2,19 @@ Currently, line numbers for links to p2p_c.m are incorrect, so ignore.
 
 ## `Function Index`
 
-# Complete Function List
 
-| **Category**                         | **Functions**                                                                                                                                                          |
-|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Trial Definition & Temporal Props** | `define_trial`, `generate_pt`, `define_temporalparameters`                                                                                                             |
-| **Cortical & Visual Space**          | `define_cortex`, `define_electrodes`, `define_visualmap`, `c2v_define_electrodes`, `generate_corticalmap`, `generate_ef`                                               |
-| **Cortical Response Simulation**     | `generate_corticalelectricalresponse`, `generate_corticalcell`                                                                                                          |
-| **Phosphene Simulation**             | `generate_phosphene`, `generate_phosphene_multiple`                                                                                                                     |
-| **Fitting Functions**                | `loop_find_threshold`, `fit_brightness`, `loop_model`, `find_threshold`, `fit_ellipse_to_phosphene`, `fit_phosphene`, `fitElectrodeGrid`                                |
-| **Spiking Models**                   | `spike_model`, `integratefire_model`, `convolve_model`, `Na_adapt`, `define_integratefirecells`, `slowgamma`                                                            |
-| **Plotting**                         | `plotcortgrid`, `plotretgrid`, `logx2raw`, `logy2raw`, `draw_ellipse`                                                                                                  |
-| **Hypothetical Array Simulation**    | `Array_Sim_Location`, `Array_Sim_Plot`, `Array_Sim_GenerateRFmaps`, `Array_Sim_Movie`                                                                                  |
-| **Utilities**                        | `gamma`, `nonlinearity`, `v2c_real`, `c2v_real`, `v2c_cplx`, `c2v_cplx`, `isValidCortex`                                                                               |
+| **Category**                         | **Functions** |
+|--------------------------------------|---------------|
+| **Trial Definition & Temporal Props** | [`define_trial`](#define_trial), [`generate_pt`](#generate_pt), [`define_temporalparameters`](#define_temporalparameters) |
+| **Cortical & Visual Space**          | [`define_cortex`](#define_cortex), [`define_electrodes`](#define_electrodes), [`define_visualmap`](#define_visualmap), [`c2v_define_electrodes`](#c2v_define_electrodes), [`generate_corticalmap`](#generate_corticalmap), [`generate_ef`](#generate_ef) |
+| **Cortical Response Simulation**     | [`generate_corticalelectricalresponse`](#generate_corticalelectricalresponse), [`generate_corticalcell`](#generate_corticalcell) |
+| **Phosphene Simulation**             | [`generate_phosphene`](#generate_phosphene), [`generate_phosphene_multiple`](#generate_phosphene_multiple) |
+| **Fitting Functions**                | [`loop_find_threshold`](#loop_find_threshold), [`fit_brightness`](#fit_brightness), [`loop_model`](#loop_model), [`find_threshold`](#find_threshold), [`fit_ellipse_to_phosphene`](#fit_ellipse_to_phosphene), [`fit_phosphene`](#fit_phosphene), [`fitElectrodeGrid`](#fitelectrodegrid) |
+| **Spiking Models**                   | [`spike_model`](#spike_model), [`integratefire_model`](#integratefire_model), [`convolve_model`](#convolve_model), [`Na_adapt`](#na_adapt), [`define_integratefirecells`](#define_integratefirecells), [`slowgamma`](#slowgamma) |
+| **Plotting**                         | [`plotcortgrid`](#plotcortgrid), [`plotretgrid`](#plotretgrid), [`logx2raw`](#logx2raw), [`logy2raw`](#logy2raw), [`draw_ellipse`](#draw_ellipse) |
+| **Hypothetical Array Simulation**    | [`Array_Sim_Location`](#array_sim_location), [`Array_Sim_Plot`](#array_sim_plot), [`Array_Sim_GenerateRFmaps`](#array_sim_generaterfmaps), [`Array_Sim_Movie`](#array_sim_movie) |
+| **Utilities**                        | [`gamma`](#gamma), [`nonlinearity`](#nonlinearity), [`v2c_real`](#v2c_real), [`c2v_real`](#c2v_real), [`v2c_cplx`](#v2c_cplx), [`c2v_cplx`](#c2v_cplx), [`isValidCortex`](#isvalidcortex) |
+                                                                               |
 
 ---
 # Trial Definition and Temporal properties
