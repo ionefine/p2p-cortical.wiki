@@ -2,18 +2,18 @@ Currently, line numbers for links to p2p_c.m are incorrect, so ignore.
 
 ## `Function Index`
 
-<html><head></head><body>
-Category | Functions
--- | --
-Trial Definition & Temporal Props | define_trial, generate_pt, define_temporalparameters
-Cortical & Visual Space | define_cortex, define_electrodes, define_visualmap, c2v_define_electrodes, generate_corticalmap, generate_ef
-Cortical Response Simulation | generate_corticalelectricalresponse, generate_corticalcell
-Phosphene Simulation | generate_phosphene, generate_phosphene_multiple
-Fitting Functions | loop_find_threshold, fit_brightness, loop_model, find_threshold, fit_ellipse_to_phosphene, fit_phosphene, fitElectrodeGrid
-Spiking Models | spike_model, integratefire_model, convolve_model, Na_adapt, define_integratefirecells, slowgamma
-Plotting | plotcortgrid, plotretgrid, logx2raw, logy2raw, draw_ellipse
-Hypothetical Array Simulation | Array_Sim_Location, Array_Sim_Plot, Array_Sim_GenerateRFmaps, Array_Sim_Movie
-Utilities | gamma, nonlinearity, v2c_real, c2v_real, v2c_cplx, c2v_cplx, isValidCortex
+| **Category**                         | **Functions**                                                                                                                                                          |
+|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Trial Definition & Temporal Props** | `define_trial`, `generate_pt`, `define_temporalparameters`                                                                                                             |
+| **Cortical & Visual Space**          | `define_cortex`, `define_electrodes`, `define_visualmap`, `c2v_define_electrodes`, `generate_corticalmap`, `generate_ef`                                               |
+| **Cortical Response Simulation**     | `generate_corticalelectricalresponse`, `generate_corticalcell`                                                                                                          |
+| **Phosphene Simulation**             | `generate_phosphene`, `generate_phosphene_multiple`                                                                                                                     |
+| **Fitting Functions**                | `loop_find_threshold`, `fit_brightness`, `loop_model`, `find_threshold`, `fit_ellipse_to_phosphene`, `fit_phosphene`, `fitElectrodeGrid`                                |
+| **Spiking Models**                   | `spike_model`, `integratefire_model`, `convolve_model`, `Na_adapt`, `define_integratefirecells`, `slowgamma`                                                            |
+| **Plotting**                         | `plotcortgrid`, `plotretgrid`, `logx2raw`, `logy2raw`, `draw_ellipse`                                                                                                  |
+| **Hypothetical Array Simulation**    | `Array_Sim_Location`, `Array_Sim_Plot`, `Array_Sim_GenerateRFmaps`, `Array_Sim_Movie`                                                                                  |
+| **Utilities**                        | `gamma`, `nonlinearity`, `v2c_real`, `c2v_real`, `v2c_cplx`, `c2v_cplx`, `isValidCortex`                                                                               |
+
 
 </body></html>
 ---
