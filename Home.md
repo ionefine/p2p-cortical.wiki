@@ -59,7 +59,7 @@ Simulates phosphene size as a function of eccentricity and electrode size. There
 ## [optUW.m](https://github.com/ionefine/p2p-cortical/blob/main/optUW.m) 
 Holds all support functions for UW optimization functions project. This contains a very helpful interface to MATLAB's 'fminsearch' function. The file also fitfunc.m contains functions required for optUW fitting functions. 
 
-## There are good ones to get you started, but there are others that produce some of the other figures in the paper or simulate other interesting things. 
+## These are good ones to get you started, but there are others that produce some of the other figures in the paper or simulate other interesting things. 
 
 
 
