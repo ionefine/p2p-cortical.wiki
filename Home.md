@@ -4,14 +4,20 @@ This wiki contains descriptions of important functions and a number of usage exa
 
 ## Function Index
 
-| Category                          | Key Functions                                                                                                                                       |
-|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Trial Definition - temporal properties** | [`define_trial`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_trial), [`generate_pt`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_pt), [`define_temporalparameters`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_temporalparameters) |
-| **Cortical and Visual Space**     | [`define_cortex`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_cortex), [`define_visualmap`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_visualmap), [`generate_corticalmap`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_corticalmap), [`generate_ef`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_ef), [`define_electrodes`](https://github.com/ionefine/p2p-cortical/wiki/Functions#define_electrodes), [`c2v_define_electrodes`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_define_electrodes) |
-| **Cortical Response Simulation**  | [`generate_corticalelectricalresponse`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_corticalelectricalresponse), [`generate_corticalcell`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_corticalcell) |
-| **Phosphene Simulation**          | [`generate_phosphene`](https://github.com/ionefine/p2p-cortical/wiki/Functions#generate_phosphene), [`fit_ellipse_to_phosphene`](https://github.com/ionefine/p2p-cortical/wiki/Functions#fit_ellipse_to_phosphene), [`convolve_model`](https://github.com/ionefine/p2p-cortical/wiki/Functions#convolve_model) |
-| **Plotting Utilities**            | [`plotretgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotretgrid), [`plotcortgrid`](https://github.com/ionefine/p2p-cortical/wiki/Functions#plotcortgrid) |
-| **Transform Utilities**           | [`v2c_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_real), [`c2v_real`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_real), [`v2c_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#v2c_cplx), [`c2v_cplx`](https://github.com/ionefine/p2p-cortical/wiki/Functions#c2v_cplx), [`isValidCortex`](https://github.com/ionefine/p2p-cortical/wiki/Functions#isvalidcortex) |
+# Function Index
+
+| **Category**                         | **Functions** |
+|--------------------------------------|---------------|
+| **Trial Definition & Temporal Props** | [define_trial](Functions#define_trial), [generate_pt](Functions#generate_pt), [define_temporalparameters](Functions#define_temporalparameters) |
+| **Cortical & Visual Space**          | [define_cortex](Functions#define_cortex), [define_electrodes](Functions#define_electrodes), [define_visualmap](Functions#define_visualmap), [c2v_define_electrodes](Functions#c2v_define_electrodes), [generate_corticalmap](Functions#generate_corticalmap), [generate_ef](Functions#generate_ef) |
+| **Cortical Response Simulation**     | [generate_corticalelectricalresponse](Functions#generate_corticalelectricalresponse), [generate_corticalcell](Functions#generate_corticalcell) |
+| **Phosphene Simulation**             | [generate_phosphene](Functions#generate_phosphene), [generate_phosphene_multiple](Functions#generate_phosphene_multiple) |
+| **Fitting Functions**                | [loop_find_threshold](Functions#loop_find_threshold), [fit_brightness](Functions#fit_brightness), [loop_model](Functions#loop_model), [find_threshold](Functions#find_threshold), [fit_ellipse_to_phosphene](Functions#fit_ellipse_to_phosphene), [fit_phosphene](Functions#fit_phosphene), [fitElectrodeGrid](Functions#fitelectrodegrid) |
+| **Spiking Models**                   | [spike_model](Functions#spike_model), [integratefire_model](Functions#integratefire_model), [convolve_model](Functions#convolve_model), [Na_adapt](Functions#na_adapt), [define_integratefirecells](Functions#define_integratefirecells), [slowgamma](Functions#slowgamma) |
+| **Plotting**                         | [plotcortgrid](Functions#plotcortgrid), [plotretgrid](Functions#plotretgrid), [logx2raw](Functions#logx2raw), [logy2raw](Functions#logy2raw), [draw_ellipse](Functions#draw_ellipse) |
+| **Hypothetical Array Simulation**    | [Array_Sim_Location](Functions#array_sim_location), [Array_Sim_Plot](Functions#array_sim_plot), [Array_Sim_GenerateRFmaps](Functions#array_sim_generaterfmaps), [Array_Sim_Movie](Functions#array_sim_movie) |
+| **Utilities**                        | [gamma](Functions#gamma), [nonlinearity](Functions#nonlinearity), [v2c_real](Functions#v2c_real), [c2v_real](Functions#c2v_real), [v2c_cplx](Functions#v2c_cplx), [c2v_cplx](Functions#c2v_cplx), [isValidCortex](Functions#isvalidcortex) |
+
 
 # Files to look at to get started
 Take a look at some of the files below to help get you started with using the p2p_c library. You can also look at the figures in the paper and their associated files if you want to simulate something similar.
